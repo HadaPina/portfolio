@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Web制作会社のコーダー職応募用ポートフォリオサイト",
+  "description": "制作実績をまとめたポートフォリオサイト",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
